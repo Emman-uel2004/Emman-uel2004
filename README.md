@@ -20,19 +20,7 @@
 
 ---
 
-### 💫 About Me
 
-<p align="left">
-  🎓 MCA Student (2025–Present) passionate about Python Development and Data Engineering.<br><br>
-  🐍 Knowledge of <b>Python, Pandas, SQL and MySQL</b>.<br><br>
-  🔄 Hands-on experience in <b>Data Cleaning, Validation, Analysis and Data Pipelines</b>.<br><br>
-  💻 Basic knowledge of <b>Web Development and Backend Development</b>.<br><br>
-  📊 Interested in <b>Data Processing, Database Management and ETL Workflows</b>.<br><br>
-  🚀 Aspiring Data Engineer, continuously improving my technical skills.<br><br>
-  🌐 Explore my <b><a href="https://emmanuel-cyan.vercel.app/">Developer Portfolio</a></b>.
-</p>
-
----
 
 ### 🛠️ Tech Stack & Tools
 
@@ -79,44 +67,8 @@
 
 ---
 
-### 💼 Professional Experience
 
-**🏢 NAPS Trainee - Life Insurance Department**
 
-**Datamatics, Puducherry | 6 Months**
-
-- 📁 Managed and maintained customer data accurately.
-- ✅ Performed data verification and validation.
-- 📄 Handled document processing.
-- 🔍 Ensured accurate data entry and data integrity.
-- 📊 Handled large volumes of records while meeting quality standards.
-
----
-
-### 🎓 Education
-
-**🎓 Master of Computer Applications (MCA)**
-
-Rajiv Gandhi Engineering College, Puducherry
-
-2025 – Present
-
-**🎓 Bachelor of Computer Applications (BCA)**
-
-Pope John Paul II College of Education, Puducherry
-
-2021 – 2024
-
-CGPA: 5.62/10
-
----
-
-### 📜 Certifications
-
-- 🏅 NPTEL Course: Joy of Computing Using Python.
-- 🏅 National Workshop: Empowering Researchers in the AI Era - Smart Research Tools, Reference Management and Ethics.
-
----
 
 ### 📚 Currently Learning
 
@@ -126,16 +78,8 @@ CGPA: 5.62/10
 
 ---
 
-### 🎯 Career Goals
 
-- 🚀 Improve Advanced Python Skills.
-- 🗄️ Strengthen SQL and Database Knowledge.
-- 🔄 Develop Data Engineering Skills.
-- 📊 Work with Large Datasets.
-- ⚙️ Build Efficient Data Pipelines.
-- 💼 Prepare for Data Engineering Opportunities.
 
----
 
 ### 📊 GitHub Statistics
 
